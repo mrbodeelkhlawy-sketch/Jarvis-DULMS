@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+google-generativeai
+selenium
+webdriver-manager
+requests
+APScheduler
+flask
+gunicorn
